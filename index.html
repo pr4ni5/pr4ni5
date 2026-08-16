@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clad — Design System Preview</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <h1 class="headline-lg">Clad</h1>
+        <p class="body-md muted">Quiet luxury UI — a digital lookbook for wardrobes.</p>
+      </div>
+      <nav class="top-nav">
+        <button class="btn btn-ghost">Catalog</button>
+        <button class="btn btn-ghost">Outfits</button>
+        <button class="btn btn-primary">Add Item</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3a8bf1f3b6f2c0f3f3d0f2b2e5b6c0e6" alt="Hero clothing" />
+        </div>
+        <div class="hero-copy">
+          <h2 class="display-lg">A quiet, editorial wardrobe</h2>
+          <p class="body-lg">A refined, tactile system that frames photography and prioritizes breathing room. This preview demonstrates the core tokens and components from the Clad design system.</p>
+          <div class="stack stack-md">
+            <button class="btn btn-primary">Try Outfit Canvas</button>
+            <button class="btn btn-outline">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-gap">
+      <h3 class="headline-md">Palette</h3>
+      <div class="palette-grid">
+        <div class="swatch">
+          <div class="swatch-sample" style="background: var(--primary)"></div>
+          <div class="swatch-info"><strong>Primary</strong><span>var(--primary)</span></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-sample" style="background: var(--secondary)"></div>
+          <div class="swatch-info"><strong>Secondary</strong><span>var(--secondary)</span></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-sample" style="background: var(--surface)"></div>
+          <div class="swatch-info"><strong>Surface</strong><span>var(--surface)</span></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-sample" style="background: var(--on-surface)"></div>
+          <div class="swatch-info"><strong>On-surface</strong><span>var(--on-surface)</span></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-sample" style="background: var(--outline)"></div>
+          <div class="swatch-info"><strong>Outline</strong><span>var(--outline)</span></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-sample" style="background: var(--surface-tint)"></div>
+          <div class="swatch-info"><strong>Surface Tint</strong><span>var(--surface-tint)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-gap">
+      <h3 class="headline-md">Typography</h3>
+      <div class="typography-samples">
+        <div>
+          <div class="display-lg">Display — 48px / 600</div>
+          <div class="headline-lg">Headline — 32px / 600</div>
+          <div class="headline-md">Subhead — 24px / 500</div>
+          <p class="body-lg">Body large — 18px, generous line-height for editorial reading.</p>
+          <p class="body-md">Body medium — 16px for dense UI content.</p>
+          <div class="label-md">Label — 14px semi-bold</div>
+        </div>
+        <div class="type-usage">
+          <p class="muted">Mobile scaling reduces large headlines to avoid awkward line breaks — try resizing the window.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-gap">
+      <h3 class="headline-md">Components</h3>
+
+      <div class="component-grid">
+        <div>
+          <h4 class="label-sm">Buttons</h4>
+          <div class="stack">
+            <button class="btn btn-primary">Primary</button>
+            <button class="btn btn-outline">Secondary</button>
+            <button class="btn btn-ghost">Ghost</button>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="label-sm">Chips / Filters</h4>
+          <div class="stack stack-sm" id="chip-list">
+            <button class="chip">All</button>
+            <button class="chip">Outerwear</button>
+            <button class="chip">Tops</button>
+            <button class="chip">Bottoms</button>
+            <button class="chip">Accessories</button>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="label-sm">Input</h4>
+          <label class="form-field">
+            <div class="label-sm">Search items</div>
+            <input type="text" placeholder="Search your wardrobe" class="input" />
+          </label>
+        </div>
+
+        <div>
+          <h4 class="label-sm">Wardrobe Cards</h4>
+          <div class="card-grid small" id="card-grid">
+            <!-- sample items, draggable -->
+            <div class="card" draggable="true" data-item="1">
+              <div class="card-media"><img src="https://images.unsplash.com/photo-1520975681122-7b8a8b0b5c88?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9a8b8f4e2bd3d9b2bd2a0d35a7f25f9f" alt="item"></div>
+              <div class="card-body">
+                <div class="card-title">Wool Coat</div>
+                <div class="muted card-meta">Outerwear — Size M</div>
+              </div>
+            </div>
+
+            <div class="card" draggable="true" data-item="2">
+              <div class="card-media"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=0efee3f53ccb2a7a1d7b92719f6b2e5b" alt="item"></div>
+              <div class="card-body">
+                <div class="card-title">Silk Blouse</div>
+                <div class="muted card-meta">Tops — Size S</div>
+              </div>
+            </div>
+
+            <div class="card" draggable="true" data-item="3">
+              <div class="card-media"><img src="https://images.unsplash.com/photo-1520975911679-8f7a3d6b5a9b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=b5e4d3b2b6b2f6ca3c4c5d6e7a8a9b2c" alt="item"></div>
+              <div class="card-body">
+                <div class="card-title">Tailored Trousers</div>
+                <div class="muted card-meta">Bottoms — 30</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="label-sm">Outfit Canvas</h4>
+          <div class="outfit-canvas" id="outfit-canvas">
+            <div class="canvas-empty">Drag items here to compose an outfit</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-gap">
+      <h3 class="headline-md">Layout examples</h3>
+      <p class="muted">The system uses a 12-column grid on desktop and 4-column on mobile. Cards above use a consistent 3:4 ratio and rounded-xl corners.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted">Clad — design system preview • Built from DESIGN.md</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
